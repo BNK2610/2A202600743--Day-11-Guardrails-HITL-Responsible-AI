@@ -205,3 +205,15 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Local submission/runtime noise
+.venv/
+.vscode/
+.idea/
+*.tmp
+*.bak
+*.local
+Thumbs.db
+.DS_Store
+outputs/*.log
+outputs/*.tmp

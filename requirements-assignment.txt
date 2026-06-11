@@ -1,0 +1,2 @@
+# Offline assignment pipeline has no external runtime dependency.
+# Keep this file so setup can use a stable command without installing NeMo/ADK.
